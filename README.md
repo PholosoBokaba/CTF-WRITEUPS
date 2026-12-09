@@ -1,0 +1,83 @@
+# INE CTF Writeups
+
+Walkthroughs of the CTFs and lab challenges I've completed on INE while building my skills in penetration testing and cybersecurity.
+
+!INE: https://ine.com
+eJPT: <img width="1362" height="687" alt="Screenshot 2026-11-19 090109" src="https://github.com/user-attachments/assets/01eb9b89-46e1-426c-9b52-4128f3f166af" />
+
+## About
+
+I'm Pholoso Bokaba, a BSc Information Technology and Business Management student at the University of Free State, focused on cybersecurity and penetration testing. After completing the INE eJPT (Junior Penetration Tester) training, I'm documenting my approach to each INE CTF to sharpen my methodology and help others preparing for the same path.
+
+## Writeup Index
+
+| # | CTF Name | Category | Difficulty | Key Techniques | Link |
+|---|----------|----------|------------|----------------|------|
+| 1 | CTF 1 name | Network / Web / PrivEsc | Easy | Nmap, Metasploit | [Read](./ctf-1/README.md) |
+| 2 | | | | | |
+| 3 | | | | | |
+
+## Repository Structure
+
+```
+.
+├── README.md
+├── ctf-1/
+│   ├── CTF1.md
+├── ctf-2/
+│   ├── CTF2.md
+│
+└── ...
+```
+
+## Methodology
+
+Every writeup follows the same workflow:
+
+1. **Reconnaissance**: host discovery, port scanning, service and version detection
+2. **Enumeration**: web directories, SMB shares, users, and service-specific checks
+3. **Exploitation**: gaining initial access through the identified weakness
+4. **Privilege Escalation**: moving from a low-privilege shell to full control
+5. **Post-Exploitation**: looting, pivoting, and capturing flags
+
+## Tools
+
+| Category | Tools |
+|----------|-------|
+| Scanning | Nmap |
+| Web | Burp Suite, Gobuster, ffuf |
+| Exploitation | Metasploit |
+| Environment | Kali Linux |
+| Other | (add as you go) |
+
+## Skills Demonstrated
+
+- Network scanning and service enumeration
+- Web application testing
+- Exploitation with Metasploit and manual techniques
+- Privilege escalation on Windows and Linux
+- Pivoting and lateral movement
+- Clear technical documentation
+
+## What Each Writeup Contains
+
+- **Overview**: CTF name, target OS, difficulty, date completed
+- **Objectives**: the flags or goals to achieve
+- **Recon and Enumeration**: commands, output, and key findings
+- **Exploitation**: the vulnerability, technique, and proof
+- **Privilege Escalation**: how access was elevated
+- **Flags**: redacted
+- **Lessons Learned**: what was new, where I got stuck, what to revisit
+
+## Disclaimer
+
+All content here is for educational purposes only. Every test was performed in the authorized INE lab environment. Do not use these techniques against systems you do not own or have explicit written permission to test. Flags are redacted out of respect for the platform and other learners.
+
+## Connect
+
+- LinkedIn: www.linkedin.com/in/pholoso-seconds-6a554a300(#)
+- GitHub: Pholoso Bokaba(#)
+
+---
+
+*Updated as I complete new INE CTFs.*
