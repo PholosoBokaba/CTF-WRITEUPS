@@ -15,53 +15,37 @@ I'm Pholoso Bokaba, a BSc Information Technology and Business Management student
 
 | # | CTF Name | Category | Difficulty | Key Techniques | Link |
 |---|----------|----------|------------|----------------|------|
-| 1 | InformationGathering| Network / Web | Easy | Nmap, Metasploit | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Information_Gathering_CTF%201.md) |
-| 2 | Footprinting And Scanning| Network /Web |Easy | Nmap host discovery, service/version scanning, banner grabbing| [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Footprinting_Scanning_CTF_1.md)|
-| 3 | Enumeration | Network | Easy | SMB/FTP/SSH enumeration, Nmap NSE scripts, Hydra	 | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Enumeration_CTF1.md)|
-| 4 | Vulnerability Assessment| Network /Web | Easy| Nessus/Nmap vuln scans, CVE research, searchsploit | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Vulnerability_Assessment_CTF1.md)|
+| 1 | InformationGathering| Network / Web | Easy | Nmap, Metasploit | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/InformationGathering/Information_Gathering_CTF%201.md) |
+| 2 | Footprinting And Scanning| Network /Web |Easy | Nmap host discovery, service/version scanning, banner grabbing| [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Footprinting&Scanning/Footprinting_Scanning_CTF_1.md)|
+| 3 | Enumeration | Network | Easy | SMB/FTP/SSH enumeration, Nmap NSE scripts, Hydra	 | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Enumeration/Enumeration_CTF1.md)|
+| 4 | Vulnerability Assessment| Network /Web | Easy| Nessus/Nmap vuln scans, CVE research, searchsploit | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/VulnerabityAssessment/Vulnerability_Assessment_CTF1.md)|
 | 5 | Networks| Network| Hard |Packet analysis (Wireshark), ARP/network-level attacks, pivoting basics |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Network-Based_Attacks.md)|
-| 6 | Host-Based Attacks CTF1| Windows /PrivEsc | Medium |WebDAV exploitation, Metasploit, privilege escalation |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Host-Based%20Attacks.md) |
-| 7 | Host-based Attacks CTF2| Linux /PrivEsc| Medium | SMB exploitation, credential cracking, privilege escalation|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Host-Based_CTF2.md) |
-| 8 | Exploitation CTF1 |Network / Web| Medium |Metasploit modules, service exploitation, reverse shells | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Exploitation_CTF1.md) |
-| 9 | Exploitation CTF2 |Network / Web | Medium| Public exploits (Exploit-DB), payload generation (msfvenom), shells	|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Exploitation_CTF2.md) |
-| 10 | Exploitation CTF3|Network / Web | Medium | Manual exploitation, brute forcing, shell upgrade|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Exploitation%20CTF3.md) |
-| 11 | Post-Exploitation CTF1|Windows  | Medium | Meterpreter, credential dumping, persistence |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Post-Exploitation%20CTF1.md)|
-| 10 | Post-Exploitation CTF2| Linux | Medium | Pivoting/port forwarding, lateral movement, file transfer |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Post-Exploitation%20CTF2.md) |
-| 11 | WebApp Pentesting | Web | Medium |Burp Suite, SQL injection (sqlmap), XSS, directory brute forcing |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/WebApp%20Pentesting%20CTF1.md)|
-| 12 | Metasploit Framework CTF1| Network /Web | Medium | Metasploit workflow, auxiliary scanners, workspaces/database	|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Metasploit%20Framework%20CTF1.md) |
-| 13 | Metasploit Framework CTF2| Network /Web| Medium | Exploit modules, post modules, meterpreter sessions	 |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Metasploit%20Framework%20CTF2.md)|
+| 6 | Host-Based Attacks CTF1| Windows /PrivEsc | Medium |WebDAV exploitation, Metasploit, privilege escalation |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Host-Based-System/Host-Based%20Attacks.md) |
+| 7 | Host-based Attacks CTF2| Linux /PrivEsc| Medium | SMB exploitation, credential cracking, privilege escalation|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Host-Based-System/Host-Based_CTF2.md) |
+| 8 | Exploitation CTF1 |Network / Web| Medium |Metasploit modules, service exploitation, reverse shells | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Exploitation/Exploitation_CTF1.md) |
+| 9 | Exploitation CTF2 |Network / Web | Medium| Public exploits (Exploit-DB), payload generation (msfvenom), shells	|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Exploitation/Exploitation_CTF2.md) |
+| 10 | Exploitation CTF3|Network / Web | Medium | Manual exploitation, brute forcing, shell upgrade|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1//Exploitation/Exploitation%20CTF3.md) |
+| 11 | Post-Exploitation CTF1|Windows  | Medium | Meterpreter, credential dumping, persistence |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Post-Exploitation//Post-Exploitation%20CTF1.md)|
+| 10 | Post-Exploitation CTF2| Linux | Medium | Pivoting/port forwarding, lateral movement, file transfer |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Post-Exploitation/Post-Exploitation%20CTF2.md) |
+| 11 | WebApp Pentesting | Web | Medium |Burp Suite, SQL injection (sqlmap), XSS, directory brute forcing |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/WebApp/WebApp%20Pentesting%20CTF1.md)|
+| 12 | Metasploit Framework CTF1| Network /Web | Medium | Metasploit workflow, auxiliary scanners, workspaces/database	|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Metasploit/Metasploit%20Framework%20CTF1.md) |
+| 13 | Metasploit Framework CTF2| Network /Web| Medium | Exploit modules, post modules, meterpreter sessions	 |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Metasploit/Metasploit%20Framework%20CTF2.md)|
 
 ## Repository Structure
 
 ```
-.
 CTF-WRITEUPS/
-├── README.md                  ← index / landing page
-├── 01-information-gathering/
-│   └── CTF1.md
-├── 02-footprinting-scanning/
-│   └── CTF1.md
-├── 03-enumeration/
-│   └── CTF1.md
-├── 04-vulnerability-assessment/
-│   └── CTF1.md
-├── 05-exploitation/
-│   ├── CTF1.md
-│   ├── CTF2.md
-│   └── CTF3.md
-├── 06-host-based-attacks/
-│   ├── CTF1.md
-│   └── CTF2.md
-├── 07-network-based-attacks/
-│   └── CTF1.md
-├── 08-metasploit-framework/
-│   ├── CTF1.md
-│   └── CTF2.md
-├── 09-post-exploitation/
-│   ├── CTF1.md
-│   └── CTF2.md
-├── 10-webapp-pentesting/
-    └── CTF1.md
+├── README.md
+├── 01-information-gathering/ctf1.md
+├── 02-footprinting-scanning/ctf1.md
+├── 03-enumeration/ctf1.md
+├── 04-vulnerability-assessment/ctf1.md
+├── 05-exploitation/ctf1.md, ctf2.md, ctf3.md
+├── 06-host-based-attacks/ctf1.md, ctf2.md
+├── 07-network-based-attacks/ctf1.md
+├── 08-metasploit-framework/ctf1.md, ctf2.md
+├── 09-post-exploitation/ctf1.md, ctf2.md
+└── 10-webapp-pentesting/ctf1.md
 
 ```
 
