@@ -2,8 +2,8 @@
 
 Walkthroughs of the CTFs and lab challenges I've completed on INE while building my skills in penetration testing and cybersecurity.
 
-!INE: https://ine.com
-eJPT: <img width="1362" height="687" alt="Screenshot 2026-11-19 090109" src="https://github.com/user-attachments/assets/01eb9b89-46e1-426c-9b52-4128f3f166af" />
+INE: https://ine.com
+<img width="1362" height="687" alt="Screenshot 2026-11-19 090109" src="https://github.com/user-attachments/assets/01eb9b89-46e1-426c-9b52-4128f3f166af" />
 
 ## About
 
@@ -48,8 +48,12 @@ Every writeup follows the same workflow:
 | Web | Burp Suite, Gobuster, ffuf |
 | Exploitation | Metasploit |
 | Environment | Kali Linux |
-| Other | (add as you go) |
-
+| Other |MsfVenom |
+|       | Hydra  |
+|       | Wireshark|
+|       | Netcat|
+|       |DavTest|
+|       | smbclient|
 ## Skills Demonstrated
 
 - Network scanning and service enumeration
