@@ -16,7 +16,7 @@ I'm Pholoso Bokaba, a BSc Information Technology and Business Management student
 | # | CTF Name | Category | Difficulty | Key Techniques | Link |
 |---|----------|----------|------------|----------------|------|
 | 1 | InformationGathering| Network / Web | Easy | Nmap, Metasploit | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Footprinting%20%26%20Scanning/Footprinting_Scanning_CTF_1.md) |
-| 2 | Footprinting And Scanning| Network /Web |Easy | Nmap host discovery, service/version scanning, banner grabbing| [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Footprinting&Scanning/Footprinting_Scanning_CTF_1.md)|
+| 2 | Footprinting And Scanning| Network /Web |Easy | Nmap host discovery, service/version scanning, banner grabbing| [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Footprinting%20%26%20Scanning/Footprinting_Scanning_CTF_1.md)|
 | 3 | Enumeration | Network | Easy | SMB/FTP/SSH enumeration, Nmap NSE scripts, Hydra	 | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Enumeration/Enumeration_CTF1.md)|
 | 4 | Vulnerability Assessment| Network /Web | Easy| Nessus/Nmap vuln scans, CVE research, searchsploit | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Vulnerability%20Assessment/Vulnerability_Assessment_CTF1.md)|
 | 5 | Networks| Network| Hard |Packet analysis (Wireshark), ARP/network-level attacks, pivoting basics |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Network-Based_Attacks.md)|
