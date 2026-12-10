@@ -61,9 +61,8 @@ CTF-WRITEUPS/
 │   ├── CTF1.md
 │   └── CTF2.md
 ├── 10-webapp-pentesting/
-│   └── CTF1.md
-└── assets/                    ← screenshots, one subfolder per CTF
-    └── exploitation-ctf1/
+    └── CTF1.md
+
 ```
 
 ## Methodology
