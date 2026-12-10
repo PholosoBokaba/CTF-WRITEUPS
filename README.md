@@ -15,7 +15,7 @@ I'm Pholoso Bokaba, a BSc Information Technology and Business Management student
 
 | # | CTF Name | Category | Difficulty | Key Techniques | Link |
 |---|----------|----------|------------|----------------|------|
-| 1 | InformationGathering| Network / Web | Easy | Nmap, Metasploit | [Read](Information_Gathering_CTF 1.md) |
+| 1 | InformationGathering| Network / Web | Easy | Nmap, Metasploit | [Read]() |
 | 2 | Footprinting And Scanning| Network /Web |Easy | Nmap host discovery, service/version scanning, banner grabbing| |
 | 3 | Enumeration | Network | Easy | SMB/FTP/SSH enumeration, Nmap NSE scripts, Hydra	 | |
 | 4 | Vulnerability Assessment| Network /Web | Easy| Nessus/Nmap vuln scans, CVE research, searchsploit | |
