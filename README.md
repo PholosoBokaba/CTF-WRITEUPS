@@ -35,13 +35,35 @@ I'm Pholoso Bokaba, a BSc Information Technology and Business Management student
 
 ```
 .
-├── README.md
-├── ctf-1/
+CTF-WRITEUPS/
+├── README.md                  ← index / landing page
+├── 01-information-gathering/
+│   └── CTF1.md
+├── 02-footprinting-scanning/
+│   └── CTF1.md
+├── 03-enumeration/
+│   └── CTF1.md
+├── 04-vulnerability-assessment/
+│   └── CTF1.md
+├── 05-exploitation/
 │   ├── CTF1.md
-├── ctf-2/
 │   ├── CTF2.md
-│
-└── ...
+│   └── CTF3.md
+├── 06-host-based-attacks/
+│   ├── CTF1.md
+│   └── CTF2.md
+├── 07-network-based-attacks/
+│   └── CTF1.md
+├── 08-metasploit-framework/
+│   ├── CTF1.md
+│   └── CTF2.md
+├── 09-post-exploitation/
+│   ├── CTF1.md
+│   └── CTF2.md
+├── 10-webapp-pentesting/
+│   └── CTF1.md
+└── assets/                    ← screenshots, one subfolder per CTF
+    └── exploitation-ctf1/
 ```
 
 ## Methodology
