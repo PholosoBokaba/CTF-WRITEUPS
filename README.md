@@ -13,9 +13,21 @@ I'm Pholoso Bokaba, a BSc Information Technology and Business Management student
 
 | # | CTF Name | Category | Difficulty | Key Techniques | Link |
 |---|----------|----------|------------|----------------|------|
-| 1 | CTF 1 name | Network / Web / PrivEsc | Easy | Nmap, Metasploit | [Read](./ctf-1/README.md) |
-| 2 | | | | | |
-| 3 | | | | | |
+| 1 | InformationGathering| Network / Web / PrivEsc | Easy | Nmap, Metasploit | [Read](./ctf-1/README.md) |
+| 2 | Footprinting And Scanning| Network /Web | | | |
+| 3 | Enumeration | | | | |
+| 4 | Vulnerability Assessment| | | | |
+| 5 | Networks| | | | |
+| 6 | Host-Based Attacks CTF1| | | | |
+| 7 | Host-based Attacks CTF2| | | | |
+| 8 | Exploitation CTF1 | | | | |
+| 9 | Exploitation CTF2 | | | | |
+| 10 | Exploitation CTF3| | | | |
+| 11 | Post-Exploitation CTF1| | | | |
+| 10 | Post-Exploitation CTF2| | | | |
+| 11 | WebApp Pentesting | | | | |
+| 12 | Metasploit Framework CTF1| | | | |
+| 13 | Metasploit Framework CTF2| | | | |
 
 ## Repository Structure
 
