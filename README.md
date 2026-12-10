@@ -2,7 +2,9 @@
 
 Walkthroughs of the CTFs and lab challenges I've completed on INE while building my skills in penetration testing and cybersecurity.
 
-INE: https://ine.com
+INE:
+https://ine.com
+
 <img width="1362" height="687" alt="Screenshot 2026-11-19 090109" src="https://github.com/user-attachments/assets/01eb9b89-46e1-426c-9b52-4128f3f166af" />
 
 ## About
@@ -13,21 +15,21 @@ I'm Pholoso Bokaba, a BSc Information Technology and Business Management student
 
 | # | CTF Name | Category | Difficulty | Key Techniques | Link |
 |---|----------|----------|------------|----------------|------|
-| 1 | InformationGathering| Network / Web / PrivEsc | Easy | Nmap, Metasploit | [Read](./ctf-1/README.md) |
-| 2 | Footprinting And Scanning| Network /Web | | | |
-| 3 | Enumeration | | | | |
-| 4 | Vulnerability Assessment| | | | |
-| 5 | Networks| | | | |
-| 6 | Host-Based Attacks CTF1| | | | |
-| 7 | Host-based Attacks CTF2| | | | |
-| 8 | Exploitation CTF1 | | | | |
-| 9 | Exploitation CTF2 | | | | |
-| 10 | Exploitation CTF3| | | | |
-| 11 | Post-Exploitation CTF1| | | | |
-| 10 | Post-Exploitation CTF2| | | | |
-| 11 | WebApp Pentesting | | | | |
-| 12 | Metasploit Framework CTF1| | | | |
-| 13 | Metasploit Framework CTF2| | | | |
+| 1 | InformationGathering| Network / Web | Easy | Nmap, Metasploit | [Read](./ctf-1/README.md) |
+| 2 | Footprinting And Scanning| Network /Web |Easy | Nmap host discovery, service/version scanning, banner grabbing| |
+| 3 | Enumeration | Network | Easy | SMB/FTP/SSH enumeration, Nmap NSE scripts, Hydra	 | |
+| 4 | Vulnerability Assessment| Network /Web | Easy| Nessus/Nmap vuln scans, CVE research, searchsploit | |
+| 5 | Networks| Network| Hard |Packet analysis (Wireshark), ARP/network-level attacks, pivoting basics | |
+| 6 | Host-Based Attacks CTF1| Windows /PrivEsc | Medium |WebDAV exploitation, Metasploit, privilege escalation | |
+| 7 | Host-based Attacks CTF2| Linux /PrivEsc| Medium | SMB exploitation, credential cracking, privilege escalation| |
+| 8 | Exploitation CTF1 |Network / Web| Medium |Metasploit modules, service exploitation, reverse shells | |
+| 9 | Exploitation CTF2 |Network / Web | Medium| Public exploits (Exploit-DB), payload generation (msfvenom), shells	| |
+| 10 | Exploitation CTF3|Network / Web | Medium | Manual exploitation, brute forcing, shell upgrade| |
+| 11 | Post-Exploitation CTF1|Windows  | Medium | Meterpreter, credential dumping, persistence | |
+| 10 | Post-Exploitation CTF2| Linux | Medium | Pivoting/port forwarding, lateral movement, file transfer | |
+| 11 | WebApp Pentesting | Web | Medium |Burp Suite, SQL injection (sqlmap), XSS, directory brute forcing | |
+| 12 | Metasploit Framework CTF1| Network /Web | Medium | Metasploit workflow, auxiliary scanners, workspaces/database	| |
+| 13 | Metasploit Framework CTF2| Network /Web| Medium | Exploit modules, post modules, meterpreter sessions	 | |
 
 ## Repository Structure
 
@@ -92,8 +94,7 @@ All content here is for educational purposes only. Every test was performed in t
 ## Connect
 
 - LinkedIn: www.linkedin.com/in/pholoso-seconds-6a554a300(#)
-- GitHub: Pholoso Bokaba(#)
+- GitHub: Pholoso Bokaba
 
 ---
 
-*Updated as I complete new INE CTFs.*
