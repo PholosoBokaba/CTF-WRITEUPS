@@ -98,7 +98,7 @@ All content here is for educational purposes only. Every test was performed in t
 
 ## Connect
 
-- LinkedIn: www.linkedin.com/in/pholoso-seconds-6a554a300(#)
+- LinkedIn: www.linkedin.com/in/pholoso-seconds-6a554a300
 - GitHub: Pholoso Bokaba
 
 ---
