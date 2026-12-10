@@ -17,7 +17,7 @@ I'm Pholoso Bokaba, a BSc Information Technology and Business Management student
 |---|----------|----------|------------|----------------|------|
 | 1 | InformationGathering| Network / Web | Easy | Nmap, Metasploit | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Information_Gathering_CTF%201.md) |
 | 2 | Footprinting And Scanning| Network /Web |Easy | Nmap host discovery, service/version scanning, banner grabbing| |
-| 3 | Enumeration | Network | Easy | SMB/FTP/SSH enumeration, Nmap NSE scripts, Hydra	 | [Read].(https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Enumeration_CTF1%201.md)|
+| 3 | Enumeration | Network | Easy | SMB/FTP/SSH enumeration, Nmap NSE scripts, Hydra	 | [Read].|
 | 4 | Vulnerability Assessment| Network /Web | Easy| Nessus/Nmap vuln scans, CVE research, searchsploit | |
 | 5 | Networks| Network| Hard |Packet analysis (Wireshark), ARP/network-level attacks, pivoting basics | |
 | 6 | Host-Based Attacks CTF1| Windows /PrivEsc | Medium |WebDAV exploitation, Metasploit, privilege escalation | |
