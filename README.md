@@ -20,16 +20,16 @@ I'm Pholoso Bokaba, a BSc Information Technology and Business Management student
 | 3 | Enumeration | Network | Easy | SMB/FTP/SSH enumeration, Nmap NSE scripts, Hydra	 | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Enumeration_CTF1.md)|
 | 4 | Vulnerability Assessment| Network /Web | Easy| Nessus/Nmap vuln scans, CVE research, searchsploit | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Vulnerability_Assessment_CTF1.md)|
 | 5 | Networks| Network| Hard |Packet analysis (Wireshark), ARP/network-level attacks, pivoting basics |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Network-Based_Attacks.md)|
-| 6 | Host-Based Attacks CTF1| Windows /PrivEsc | Medium |WebDAV exploitation, Metasploit, privilege escalation |[Read] |
-| 7 | Host-based Attacks CTF2| Linux /PrivEsc| Medium | SMB exploitation, credential cracking, privilege escalation|[Read] |
-| 8 | Exploitation CTF1 |Network / Web| Medium |Metasploit modules, service exploitation, reverse shells | |
-| 9 | Exploitation CTF2 |Network / Web | Medium| Public exploits (Exploit-DB), payload generation (msfvenom), shells	|[Read] |
-| 10 | Exploitation CTF3|Network / Web | Medium | Manual exploitation, brute forcing, shell upgrade|[Read] |
-| 11 | Post-Exploitation CTF1|Windows  | Medium | Meterpreter, credential dumping, persistence |[Read]|
+| 6 | Host-Based Attacks CTF1| Windows /PrivEsc | Medium |WebDAV exploitation, Metasploit, privilege escalation |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Host-Based%20Attacks.md) |
+| 7 | Host-based Attacks CTF2| Linux /PrivEsc| Medium | SMB exploitation, credential cracking, privilege escalation|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Host-Based_CTF2.md) |
+| 8 | Exploitation CTF1 |Network / Web| Medium |Metasploit modules, service exploitation, reverse shells | [Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Exploitation_CTF1.md) |
+| 9 | Exploitation CTF2 |Network / Web | Medium| Public exploits (Exploit-DB), payload generation (msfvenom), shells	|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Exploitation_CTF2.md) |
+| 10 | Exploitation CTF3|Network / Web | Medium | Manual exploitation, brute forcing, shell upgrade|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Exploitation%20CTF3.md) |
+| 11 | Post-Exploitation CTF1|Windows  | Medium | Meterpreter, credential dumping, persistence |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Post-Exploitation%20CTF1.md)|
 | 10 | Post-Exploitation CTF2| Linux | Medium | Pivoting/port forwarding, lateral movement, file transfer |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Post-Exploitation%20CTF2.md) |
 | 11 | WebApp Pentesting | Web | Medium |Burp Suite, SQL injection (sqlmap), XSS, directory brute forcing |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/WebApp%20Pentesting%20CTF1.md)|
-| 12 | Metasploit Framework CTF1| Network /Web | Medium | Metasploit workflow, auxiliary scanners, workspaces/database	|[Read]() |
-| 13 | Metasploit Framework CTF2| Network /Web| Medium | Exploit modules, post modules, meterpreter sessions	 |[Read] |
+| 12 | Metasploit Framework CTF1| Network /Web | Medium | Metasploit workflow, auxiliary scanners, workspaces/database	|[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Metasploit%20Framework%20CTF1.md) |
+| 13 | Metasploit Framework CTF2| Network /Web| Medium | Exploit modules, post modules, meterpreter sessions	 |[Read](https://github.com/PholosoBokaba/CTF-WRITEUPS/blob/PholosoBokaba-CTF-1/Metasploit%20Framework%20CTF2.md)|
 
 ## Repository Structure
 
