@@ -1,4 +1,4 @@
-<img width="940" height="480" alt="image" src="https://github.com/user-attachments/assets/0f76860f-bcfd-4e29-ae67-b204eb3ddf4a" /># Host & Network Penetration Testing: The Metasploit Framework CTF 1
+# Host & Network Penetration Testing: The Metasploit Framework CTF 1
 
 **Tools:** Nmap, Metasploit Framework, mssql
 
