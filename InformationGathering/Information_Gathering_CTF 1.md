@@ -60,7 +60,7 @@ Paths such as ‘/wp-content/’ are another sign of WordPress.
 
 <img width="940" height="155" alt="image" src="https://github.com/user-attachments/assets/816ac622-de06-4355-97c5-352c4f50d302" />
 
-##Method B: Nmap scripts and version detection.
+## Method B: Nmap scripts and version detection.
 
 <img width="940" height="348" alt="image" src="https://github.com/user-attachments/assets/0d4fed47-7a76-4abd-9108-a65094ef67d9" />
 
