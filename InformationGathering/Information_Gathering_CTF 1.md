@@ -44,12 +44,12 @@ Disallow: /example-path/
 ---
 
 ---
-##Flag 2: Identify the website and its version 
->Question: what website is running on target, and what is the version?
+## Flag 2: Identify the website and its version 
+> Question: what website is running on target, and what is the version?
 **Why:**  the technology and the version decide what to test next. Each platform has  its own layout and known vulnerabilities, and a specific version can be matched to public CVEs. This is called fingerprinting.
 
 
-##Method A: view the page source
+## Method A: view the page source
 Press `CTRL +U `  in FireFox.
 ** How it works:** the browser renders HTML, but the raw source can contain comments, scripts and style sheet links, and `<meta` tags. CMS platforms often add a generator tag:
 ```
@@ -78,7 +78,7 @@ Option	Meaning
 ---
 
 ---
-##Flag 3: Directory browsing
+## Flag 3: Directory browsing
 > Hint directory browsing might reveal where files are stored.
 
 <img width="914" height="634" alt="image" src="https://github.com/user-attachments/assets/2c6a8a19-282e-4f24-8ac7-35bebcab4cda" />
@@ -97,7 +97,7 @@ dirb http://<TARGET-IP>/
 ---
 
 ---
-##Flag 4: Mirrored files
+## Flag 4: Mirrored files
    > Hint: an overlooked backup file in the Webroot can be problematic if it reveals sensitive configuration details.
 **What I did**
 ```
@@ -119,7 +119,7 @@ curl http://target.ine.local/wp-config.bak
 ---
 
 ---
-##Flag 5: Mirrored files
+## Flag 5: Mirrored files
 > Hint: certain files may reveal something interesting when mirrored.
 **What I did**
 ```
